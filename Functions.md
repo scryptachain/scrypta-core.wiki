@@ -1,1 +1,0 @@
-This page will explain every function inside ScryptaCoreJS.
